@@ -83,6 +83,7 @@ class MysqlDB:
             db: {}
             user_name: {}
             user_pass: {}
+            charset: {}
             exception: {}
             """.format(
                     ip, port, db, user_name, user_pass, charset, e
